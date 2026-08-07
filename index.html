@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booleans & If/Else — Practice</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Booleans & If/Else</h1>
+        <p>
+            Let's practice in the browser. Open text pad. Create two files: <code>index.html</code>
+            and <code>script.js</code>. Open the html file in the browser and press <code>F12</code> 
+            to open the console.
+        </p>
+    </br>
+        <p>
+            Then, in your <code>script.js</code> file, do the exercises
+            below.
+        </p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Booleans</h2>
+
+            <p>A <strong>boolean</strong> is a value that's only ever <code>true</code> or <code>false</code>. Comparisons — like <code>&gt;</code>, <code>&lt;</code>, and <code>===</code> — always produce a boolean.</p>
+
+            <div class="remember">
+                <div class="anatomy-diagram">
+                    <div class="anatomy-part">
+                        <code>true</code> / <code>false</code>
+                        <span class="anatomy-arrow">↑</span>
+                        <span class="anatomy-label">the only two boolean values</span>
+                    </div>
+                    <div class="anatomy-part">
+                        <code>10 &gt; 3</code>
+                        <span class="anatomy-arrow">↑</span>
+                        <span class="anatomy-label">a comparison — evaluates to true</span>
+                    </div>
+                    <div class="anatomy-part">
+                        <code>10 &lt; 3</code>
+                        <span class="anatomy-arrow">↑</span>
+                        <span class="anatomy-label">evaluates to false</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2>If / else</h2>
+
+            <p>An <strong>if statement</strong> only runs its code when the condition is <code>true</code>. Add an <strong>else</strong> to run different code when it's <code>false</code>.</p>
+
+            <div class="remember">
+                <pre><code>let age = 15;
+
+if (age &gt;= 13) {
+    console.log('Teenager');
+} else {
+    console.log('Kid');
+}</code></pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>Try it yourself</h2>
+
+            <div class="remember">
+                <p>1. Make a variable called <code>isSunny</code> set to <code>true</code>, then log it.</p>
+                <pre><code>let isSunny = <span class="code-comment">// finish this line</span>
+console.log(isSunny);</code></pre>
+            </div>
+
+            <div class="remember">
+                <p>2. Log what <code>10 &gt; 3</code> evaluates to. Then try <code>10 &lt; 3</code>.</p>
+                <pre><code>console.log(10 &gt; 3);
+console.log(10 &lt; 3);</code></pre>
+            </div>
+
+            <div class="remember">
+                <p>3. Write an if statement that logs <code>'It's cold!'</code> when <code>temperature</code> is less than 60.</p>
+                <pre><code>let temperature = 45;
+<span class="code-comment">// write an if statement here</span>
+
+
+</code></pre>
+            </div>
+
+            <div class="remember">
+                <p>4. Add an <code>else</code> to this if statement so it logs <code>'Not a match'</code> when the names aren't equal.</p>
+                <pre><code>let name1 = 'Max';
+let name2 = 'Sam';
+
+if (name1 === name2) {
+    console.log('Match!');
+}
+<span class="code-comment">// add an else here</span></code></pre>
+            </div>
+
+            <div class="remember">
+                <p>5. This always logs <code>'You can ride!'</code>, no matter what. Fix the condition so it only logs that when <code>height</code> is 48 or more.</p>
+                <pre><code>let height = 40;
+
+if (true) { <span class="code-comment">// change this</span>
+    console.log('You can ride!');
+}</code></pre>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
